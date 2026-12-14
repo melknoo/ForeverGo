@@ -308,6 +308,8 @@
     <string name="fw_browser_login_failed">Anmeldung bei Battle.net fehlgeschlagen. Bitte versuche es erneut.</string>
     <string name="fw_browser_login_finishing">Anmeldung bei Battle.net wird abgeschlossen…</string>
     <string name="fw_browser_login_forever_only">Die Anmeldeseite funktioniert nur mit WoW Forever, nicht mit den anderen Spielversionen.</string>
+    <string name="fw_browser_login_unavailable">Diese Version hat keine Browser-Anmeldung. Das Spiel fragt selbst nach deinem Battle.net-Login.</string>
+    <string name="fw_launch_failed_reason">Das Spiel konnte nicht starten: %1$s</string>
     <string name="fw_browser_login_helper_stopped">Der Wine-Anmeldehelfer wurde beendet, bevor die Anmeldung abgeschlossen war (Status %1$d). Siehe _forever_/Logs/BrowserLogin.log in deinem Spielordner.</string>
     <string name="fw_browser_login_insecure">Die sichere Verbindung der Anmeldeseite konnte nicht überprüft werden.</string>
     <string name="fw_browser_login_launching">WoW wird mit der Battle.net-Sitzung gestartet…</string>

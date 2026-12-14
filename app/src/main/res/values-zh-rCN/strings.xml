@@ -611,6 +611,8 @@
     <string name="fw_app_update_downloading_title">正在下载 %1$s</string>
     <string name="fw_app_update_megabytes">%1$d / %2$d MB</string>
     <string name="fw_browser_login_forever_only">战网登录页面仅适用于 WoW Forever。</string>
+    <string name="fw_browser_login_unavailable">此版本不支持浏览器登录。游戏会自行要求输入战网账号。</string>
+    <string name="fw_launch_failed_reason">无法启动游戏：%1$s</string>
     <string name="fw_browser_login_sign_out">退出战网登录</string>
     <string name="fw_browser_login_signed_out">已退出。下次开始游戏时，登录页面会询问要使用哪个账号。</string>
     <string name="fw_choose_a_zip_file">选择 ZIP 文件</string>

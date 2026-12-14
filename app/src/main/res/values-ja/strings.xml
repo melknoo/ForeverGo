@@ -357,6 +357,8 @@
     <string name="fw_browser_login_failed">Battle.net のサインインに失敗しました。もう一度お試しください。</string>
     <string name="fw_browser_login_finishing">Battle.net のサインインを完了しています…</string>
     <string name="fw_browser_login_forever_only">このサインインページは WoW Forever でのみ動作し、他のゲームバージョンでは動作しません。</string>
+    <string name="fw_browser_login_unavailable">このビルドにはブラウザでのサインインがありません。ゲームが Battle.net のログインを直接求めます。</string>
+    <string name="fw_launch_failed_reason">ゲームを起動できませんでした: %1$s</string>
     <string name="fw_browser_login_helper_stopped">サインインが完了する前に Wine のログインヘルパーが停止しました (ステータス %1$d)。ゲームフォルダ内の _forever_/Logs/BrowserLogin.log を確認してください。</string>
     <string name="fw_browser_login_insecure">サインインページの安全な接続を確認できませんでした。</string>
     <string name="fw_browser_login_launching">Battle.net セッションで WoW を起動中…</string>

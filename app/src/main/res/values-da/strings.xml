@@ -309,6 +309,8 @@
     <string name="fw_browser_login_failed">Battle.net-login mislykkedes. Prøv igen.</string>
     <string name="fw_browser_login_finishing">Fuldfører Battle.net-login…</string>
     <string name="fw_browser_login_forever_only">Loginsiden virker kun til WoW Forever, ikke de andre spilversioner.</string>
+    <string name="fw_browser_login_unavailable">Denne version har ikke login i browseren. Spillet beder selv om dit Battle.net-login.</string>
+    <string name="fw_launch_failed_reason">Spillet kunne ikke starte: %1$s</string>
     <string name="fw_browser_login_helper_stopped">Wine-loginhjælperen stoppede, før login var færdigt (status %1$d). Se _forever_/Logs/BrowserLogin.log i din spilmappe.</string>
     <string name="fw_browser_login_insecure">Loginsidens sikre forbindelse kunne ikke bekræftes.</string>
     <string name="fw_browser_login_launching">Starter WoW med Battle.net-sessionen…</string>

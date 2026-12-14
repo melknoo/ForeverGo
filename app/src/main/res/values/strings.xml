@@ -644,6 +644,8 @@
     <string name="fw_browser_login_sign_out">Sign out of Battle.net</string>
     <string name="fw_browser_login_signed_out">Signed out. The next time you press Play, the sign-in page asks which account to use.</string>
     <string name="fw_browser_login_forever_only">The sign-in page only works for WoW Forever, not the other game versions.</string>
+    <string name="fw_browser_login_unavailable">This build has no browser sign-in. The game asks for your Battle.net login itself.</string>
+    <string name="fw_launch_failed_reason">The game couldn\'t start: %1$s</string>
     <string name="fw_game_files_repair_description">Downloads %1$s from Blizzard’s servers. Repair checks every file and only downloads what is missing or damaged.</string>
     <string name="fw_first_time_files">Downloading first-time files…</string>
     <string name="fw_launching_game">Launching game…</string>

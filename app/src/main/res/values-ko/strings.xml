@@ -360,6 +360,8 @@
     <string name="fw_browser_login_failed">Battle.net 로그인에 실패했습니다. 다시 시도하세요.</string>
     <string name="fw_browser_login_finishing">Battle.net 로그인을 완료하는 중…</string>
     <string name="fw_browser_login_forever_only">이 로그인 페이지는 WoW Forever에서만 작동하며, 다른 게임 버전에서는 작동하지 않습니다.</string>
+    <string name="fw_browser_login_unavailable">이 빌드에는 브라우저 로그인이 없습니다. 게임이 직접 Battle.net 로그인을 요청합니다.</string>
+    <string name="fw_launch_failed_reason">게임을 시작할 수 없습니다: %1$s</string>
     <string name="fw_browser_login_helper_stopped">로그인이 완료되기 전에 Wine 로그인 도우미가 중지되었습니다 (상태 %1$d). 게임 폴더의 _forever_/Logs/BrowserLogin.log를 확인하세요.</string>
     <string name="fw_browser_login_insecure">로그인 페이지의 보안 연결을 확인할 수 없습니다.</string>
     <string name="fw_browser_login_launching">Battle.net 세션으로 WoW 시작 중…</string>

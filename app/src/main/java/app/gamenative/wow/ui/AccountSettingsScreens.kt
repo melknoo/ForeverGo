@@ -286,6 +286,10 @@ private fun BrowserLoginSection(launcher: LauncherController) {
     val context = LocalContext.current
     var browser by remember { mutableStateOf(BattleNetBrowserLogin.enabled(context)) }
     var which by remember { mutableStateOf(false) }
+    if (!BattleNetBrowserLogin.available(context)) {
+        Text(stringResource(R.string.fw_browser_login_unavailable), style = Fw.Secondary.copy(color = Fw.Warn))
+        return
+    }
     if (launcher.files.product != app.gamenative.wow.product.WowProduct.FOREVER) {
         Text(stringResource(R.string.fw_browser_login_forever_only), style = Fw.Secondary.copy(color = Fw.Warn))
     }

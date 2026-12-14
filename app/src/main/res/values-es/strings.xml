@@ -361,6 +361,8 @@
     <string name="fw_browser_login_failed">Error al iniciar sesión en Battle.net. Inténtalo de nuevo.</string>
     <string name="fw_browser_login_finishing">Completando el inicio de sesión de Battle.net…</string>
     <string name="fw_browser_login_forever_only">La página de inicio de sesión solo funciona con WoW Forever, no con las otras versiones del juego.</string>
+    <string name="fw_browser_login_unavailable">Esta versión no tiene inicio de sesión en el navegador. El juego pide tu cuenta de Battle.net.</string>
+    <string name="fw_launch_failed_reason">No se pudo iniciar el juego: %1$s</string>
     <string name="fw_browser_login_helper_stopped">El asistente de inicio de sesión de Wine se detuvo antes de completarlo (estado %1$d). Consulta _forever_/Logs/BrowserLogin.log en la carpeta de tu juego.</string>
     <string name="fw_browser_login_insecure">No se pudo verificar la conexión segura de la página de inicio de sesión.</string>
     <string name="fw_browser_login_launching">Iniciando WoW con la sesión de Battle.net…</string>

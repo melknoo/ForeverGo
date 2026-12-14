@@ -2052,6 +2052,9 @@ fun XServerScreen(
                             }
                             PluviaApp.xEnvironment = null
                             onGameLaunchError?.invoke("Failed to setup wine: ${e.message}")
+                            // Without a game there is nothing to show but black: say why and go back to the launcher.
+                            SnackbarManager.show(context.getString(R.string.fw_launch_failed_reason, e.message ?: e.javaClass.simpleName))
+                            CoroutineScope(Dispatchers.Main).launch { PluviaApp.events.emit(AndroidEvent.ForceCloseApp) }
                         } finally {
                             setupExecutor.shutdown()
                         }

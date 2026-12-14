@@ -359,6 +359,8 @@
     <string name="fw_browser_login_failed">Autentificarea Battle.net a eșuat. Încearcă din nou.</string>
     <string name="fw_browser_login_finishing">Se finalizează autentificarea Battle.net…</string>
     <string name="fw_browser_login_forever_only">Pagina de autentificare funcționează doar pentru WoW Forever, nu și pentru celelalte versiuni ale jocului.</string>
+    <string name="fw_browser_login_unavailable">Această versiune nu are autentificare în browser. Jocul îți cere singur datele Battle.net.</string>
+    <string name="fw_launch_failed_reason">Jocul nu a putut porni: %1$s</string>
     <string name="fw_browser_login_helper_stopped">Asistentul de autentificare Wine s-a oprit înainte de finalizarea autentificării (stare %1$d). Vezi _forever_/Logs/BrowserLogin.log în folderul jocului.</string>
     <string name="fw_browser_login_insecure">Conexiunea securizată a paginii de autentificare nu a putut fi verificată.</string>
     <string name="fw_browser_login_launching">Se pornește WoW cu sesiunea Battle.net…</string>

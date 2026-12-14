@@ -57,12 +57,19 @@ internal object BattleNetBrowserLogin {
     /** The callback belongs to this launch even if sign-in is cancelled or another attempt starts. */
     class Launch(val command: String, val onExit: (Int) -> Unit)
 
-    // Default on: Battle.net rejects the password login on devices it hasn't confirmed (BLZ51914400).
-    fun enabled(context: Context): Boolean = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-        .getBoolean("enabled", true)
+    /**
+     * The helper is built only by the release workflow, so a local or dev build can lack it. Such a build signs in the
+     * game's own way instead of failing every launch with a black screen.
+     */
+    fun available(context: Context): Boolean = runCatching { context.assets.open(ASSET).close() }.isSuccess
 
-    /** The player picked a method (Settings or the first-Play dialog); until then Play asks. */
-    fun chosen(context: Context): Boolean = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).contains("enabled")
+    // Default on: Battle.net rejects the password login on devices it hasn't confirmed (BLZ51914400).
+    fun enabled(context: Context): Boolean = available(context) &&
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean("enabled", true)
+
+    /** The player picked a method (Settings or the first-Play dialog); until then Play asks. Without the helper there is no choice. */
+    fun chosen(context: Context): Boolean = !available(context) ||
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).contains("enabled")
 
     fun setEnabled(context: Context, enabled: Boolean) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean("enabled", enabled).apply()

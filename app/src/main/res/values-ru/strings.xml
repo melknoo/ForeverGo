@@ -231,6 +231,8 @@
     <string name="fw_browser_login_failed">Не удалось войти в Battle.net. Повторите попытку.</string>
     <string name="fw_browser_login_finishing">Завершение входа в Battle.net…</string>
     <string name="fw_browser_login_forever_only">Страница входа работает только для WoW Forever, но не для других версий игры.</string>
+    <string name="fw_browser_login_unavailable">В этой сборке нет входа через браузер. Игра сама запросит данные Battle.net.</string>
+    <string name="fw_launch_failed_reason">Не удалось запустить игру: %1$s</string>
     <string name="fw_browser_login_helper_stopped">Вспомогательная программа входа Wine остановилась до завершения входа (статус %1$d). См. _forever_/Logs/BrowserLogin.log в папке игры.</string>
     <string name="fw_browser_login_insecure">Не удалось проверить защищённое соединение страницы входа.</string>
     <string name="fw_browser_login_launching">Запуск WoW с сеансом Battle.net…</string>

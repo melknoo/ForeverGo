@@ -360,6 +360,8 @@
     <string name="fw_browser_login_failed">Accesso a Battle.net non riuscito. Riprova.</string>
     <string name="fw_browser_login_finishing">Completamento dell\'accesso a Battle.net…</string>
     <string name="fw_browser_login_forever_only">La pagina di accesso funziona solo con WoW Forever, non con le altre versioni del gioco.</string>
+    <string name="fw_browser_login_unavailable">Questa versione non ha l\'accesso dal browser. Il gioco chiede direttamente il tuo login Battle.net.</string>
+    <string name="fw_launch_failed_reason">Impossibile avviare il gioco: %1$s</string>
     <string name="fw_browser_login_helper_stopped">L\'helper di accesso di Wine si è arrestato prima del completamento dell\'accesso (stato %1$d). Vedi _forever_/Logs/BrowserLogin.log nella cartella del gioco.</string>
     <string name="fw_browser_login_insecure">Impossibile verificare la connessione sicura della pagina di accesso.</string>
     <string name="fw_browser_login_launching">Avvio di WoW con la sessione Battle.net…</string>

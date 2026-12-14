@@ -360,6 +360,8 @@
     <string name="fw_browser_login_failed">Échec de la connexion à Battle.net. Veuillez réessayer.</string>
     <string name="fw_browser_login_finishing">Finalisation de la connexion à Battle.net…</string>
     <string name="fw_browser_login_forever_only">La page de connexion ne fonctionne qu\'avec WoW Forever, pas avec les autres versions du jeu.</string>
+    <string name="fw_browser_login_unavailable">Cette version n\'a pas de connexion par navigateur. Le jeu demande lui-même votre identifiant Battle.net.</string>
+    <string name="fw_launch_failed_reason">Le jeu n\'a pas pu démarrer : %1$s</string>
     <string name="fw_browser_login_helper_stopped">L\'assistant de connexion Wine s\'est arrêté avant la fin de la connexion (statut %1$d). Consultez _forever_/Logs/BrowserLogin.log dans votre dossier de jeu.</string>
     <string name="fw_browser_login_insecure">La connexion sécurisée de la page de connexion n\'a pas pu être vérifiée.</string>
     <string name="fw_browser_login_launching">Démarrage de WoW avec la session Battle.net…</string>

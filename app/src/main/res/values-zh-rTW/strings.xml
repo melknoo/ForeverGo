@@ -591,6 +591,8 @@
     <string name="fw_app_update_downloading_title">正在下載 %1$s</string>
     <string name="fw_app_update_megabytes">%1$d / %2$d MB</string>
     <string name="fw_browser_login_forever_only">Battle.net 登入頁面僅適用於 WoW Forever。</string>
+    <string name="fw_browser_login_unavailable">此版本不支援瀏覽器登入。遊戲會自行要求輸入 Battle.net 帳號。</string>
+    <string name="fw_launch_failed_reason">無法啟動遊戲：%1$s</string>
     <string name="fw_browser_login_sign_out">登出 Battle.net</string>
     <string name="fw_browser_login_signed_out">已登出。下次開始遊戲時，登入頁面會詢問要使用哪個帳號。</string>
     <string name="fw_choose_a_zip_file">選擇 ZIP 檔案</string>
