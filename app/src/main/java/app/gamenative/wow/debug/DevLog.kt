@@ -61,6 +61,17 @@ object DevLog {
         return "bits=0x${b.bits.toString(16)} $flags kind=${b.kind} dockRight=${"%.2f".format(b.dockRight)}"
     }
 
+    /**
+     * `NAME=value` lines from `extra_env.txt` in the debug folder, for trying driver switches (e.g. PANVK_DEBUG) per launch
+     * without a rebuild: `adb push extra_env.txt /sdcard/Android/data/<package>/files/debug/`. Empty when there is no file.
+     */
+    fun extraEnv(context: Context): Map<String, String> = runCatching {
+        File(DebugLog.dir(context), "extra_env.txt").readLines()
+            .map { it.trim() }
+            .filter { it.isNotEmpty() && !it.startsWith("#") && '=' in it }
+            .associate { it.substringBefore('=').trim() to it.substringAfter('=').trim() }
+    }.getOrDefault(emptyMap())
+
     /** The driver's own `driverVersion` from its installed meta.json; "?" when unreadable. */
     fun driverVersion(context: Context, driver: String) = runCatching {
         org.json.JSONObject(File(context.filesDir, "contents/adrenotools/$driver/meta.json").readText()).optString("driverVersion")

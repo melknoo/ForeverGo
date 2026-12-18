@@ -2646,6 +2646,12 @@ private fun setupXEnvironment(
             if (!tuDebug.contains("nolrz")) tuDebug = (if (!tuDebug.isEmpty()) "$tuDebug," else "") + "nolrz"
             envVars.put("TU_DEBUG", tuDebug)
         }
+        if (BuildConfig.DEV) {
+            app.gamenative.wow.debug.DevLog.extraEnv(context).forEach { (name, value) ->
+                envVars.put(name, value)
+                app.gamenative.wow.debug.DevLog.launch("extra env: $name=$value")
+            }
+        }
 
         // Timber.d("3 Container drives: ${container.drives}")
         val bindingPaths = mutableListOf<String>()

@@ -24,6 +24,31 @@ On older Android versions or unlisted Mali models, the launcher warns before try
 
 For a Dev build, inspect the **FGDEV-launch** PanVK probe result and the **FGDEV-wine** DXVK adapter name. A probe result beginning with `PanVK-` confirms that the separate process enumerated a Vulkan physical device with r10. Verify the adapter again in DXVK output to confirm what the game actually loaded. A passing probe cannot guarantee D3D11 compatibility, correct textures or stable gameplay.
 
+A Dev build also applies `NAME=value` lines from `extra_env.txt` in its debug folder to the game's environment, so driver switches can be tried without a rebuild:
+
+```sh
+echo PANVK_DEBUG=sync > extra_env.txt
+adb push extra_env.txt /sdcard/Android/data/app.wowforeverytouch.dev/files/debug/
+```
+
+Each applied line appears under **FGDEV-launch**. Delete the file to go back to the defaults.
+
+## Test results
+
+| Device | GPU | Android | Furthest step | Notes |
+| --- | --- | --- | --- | --- |
+| Galaxy S20 Ultra (SM-G988B, Exynos 990) | Mali-G77 MC11 | 13 | Intro cinematic (about 50 fps) | The GPU stops when the login screen starts: the screen turns black while sound continues. |
+
+On the Galaxy S20 Ultra, PanVK r10 passes the probe and the game creates its D3D11 device on `Wrapper(PanVK-G77 MC11)`. The photosensitivity warning shows colored pixels or stripes. The intro runs smoothly. When the login screen's 3D scene starts, kbase terminates a GPU job and every following job fails:
+
+```
+E/MESA: kbase: atom 50 finished with event code 4, not DONE
+E/MESA: kbase: atom 51 finished with event code 66, not DONE   (about 100 more)
+E/MESA: panvk: the kbase submission did not complete
+```
+
+The game keeps running without presenting frames. `PANVK_DEBUG` set to `linear`, `sync`, `copy_gfx`, `no_extended_va_range` or `force_simultaneous`, and `RenderScale` 0.5, all fail at the same point. With **This device's own driver**, the game finds no suitable graphics card. This device has no working driver for the login screen with r10.
+
 ## Integration
 
 The app uses the [upstream v1.6.0 binary](https://github.com/JimVulkan/mali-panvk/releases/tag/v1.6.0) from revision `58f2c55`. The component fetcher checks the original ZIP against `tools/components.sha256`. The app checks the extracted library digest before use. The original package can also be selected through the driver importer.
